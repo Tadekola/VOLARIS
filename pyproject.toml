@@ -1,0 +1,13 @@
+[project]
+name = "volaris"
+version = "0.1.0"
+description = "Volatility-Aware Risk & Allocation Intelligence System"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.setuptools]
+packages = ["regime", "volaris", "volaris.permissions"]

@@ -1,0 +1,57 @@
+{
+  "description": "Example open positions file for VOLARIS",
+  "last_updated": "2025-12-26",
+  "positions": [
+    {
+      "position_id": "IC_SPY_20260208_001",
+      "strategy_type": "iron_condor",
+      "underlying": "SPY",
+      "expiration": "2026-02-08",
+      "contracts": 3,
+      "entry_date": "2025-12-20",
+      "entry_price": -1.50,
+      "per_contract_max_loss": 350.0,
+      "current_price": -0.90,
+      "unrealized_pnl": 180.0,
+      "status": "open",
+      "delta": -5,
+      "gamma": 0.8,
+      "theta": 15.0,
+      "vega": -12.0
+    },
+    {
+      "position_id": "BWB_QQQ_20260215_002",
+      "strategy_type": "broken_wing_butterfly",
+      "underlying": "QQQ",
+      "expiration": "2026-02-15",
+      "contracts": 2,
+      "entry_date": "2025-12-18",
+      "entry_price": -0.75,
+      "per_contract_max_loss": 425.0,
+      "current_price": -0.50,
+      "unrealized_pnl": 50.0,
+      "status": "open",
+      "delta": -8,
+      "gamma": 0.5,
+      "theta": 10.0,
+      "vega": -8.0
+    },
+    {
+      "position_id": "DD_IWM_20260122_003",
+      "strategy_type": "directional_debit_spread",
+      "underlying": "IWM",
+      "expiration": "2026-01-22",
+      "contracts": 5,
+      "entry_date": "2025-12-15",
+      "entry_price": 2.00,
+      "per_contract_max_loss": 200.0,
+      "current_price": 2.50,
+      "unrealized_pnl": 250.0,
+      "status": "open",
+      "delta": 35,
+      "gamma": 1.2,
+      "theta": -8.0,
+      "vega": 5.0
+    }
+  ]
+}

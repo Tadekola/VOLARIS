@@ -1,0 +1,109 @@
+{
+  "run_date": "2025-12-26",
+  "symbols": [
+    "SPY",
+    "QQQ",
+    "IWM"
+  ],
+  "equity": 75000.0,
+  "providers": "yahoo+tradier+public",
+  "regimes": {
+    "SPY": "normal_iv",
+    "QQQ": "normal_iv",
+    "IWM": "normal_iv"
+  },
+  "recommendations": {
+    "recommendations": [
+      {
+        "rank": 1,
+        "strategy_type": "broken_wing_butterfly",
+        "underlying": "IWM",
+        "is_approved": true,
+        "total_score": 80.7,
+        "contracts": 2,
+        "score_breakdown": {
+          "regime_alignment": 50.0,
+          "risk_budget_fit": 81.1,
+          "return_on_risk": 100,
+          "diversification": 80.0,
+          "liquidity": 99.8,
+          "event_risk_penalty": 0.0,
+          "concentration_penalty": 0.0,
+          "vega_concentration_penalty": 0.0,
+          "total_penalties": 0.0
+        },
+        "reasons": [
+          "Regime: Neutral regime alignment",
+          "Budget: Good fit: using 19% of remaining capacity",
+          "RoR: Excellent RoR: 1.05x",
+          "Diversification: Good: First position in portfolio",
+          "Liquidity: Acceptable liquidity: 2.0% avg spread"
+        ],
+        "warnings": []
+      },
+      {
+        "rank": 2,
+        "strategy_type": "broken_wing_butterfly",
+        "underlying": "SPY",
+        "is_approved": true,
+        "total_score": 80.5,
+        "contracts": 2,
+        "score_breakdown": {
+          "regime_alignment": 50.0,
+          "risk_budget_fit": 80.1,
+          "return_on_risk": 100,
+          "diversification": 80.0,
+          "liquidity": 100,
+          "event_risk_penalty": 0.0,
+          "concentration_penalty": 0.0,
+          "vega_concentration_penalty": 0.0,
+          "total_penalties": 0.0
+        },
+        "reasons": [
+          "Regime: Neutral regime alignment",
+          "Budget: Good fit: using 17% of remaining capacity",
+          "RoR: Excellent RoR: 1.25x",
+          "Diversification: Good: First position in portfolio",
+          "Liquidity: Excellent liquidity: 0.6% avg spread"
+        ],
+        "warnings": []
+      },
+      {
+        "rank": 3,
+        "strategy_type": "broken_wing_butterfly",
+        "underlying": "QQQ",
+        "is_approved": true,
+        "total_score": 80.5,
+        "contracts": 2,
+        "score_breakdown": {
+          "regime_alignment": 50.0,
+          "risk_budget_fit": 79.8,
+          "return_on_risk": 100,
+          "diversification": 80.0,
+          "liquidity": 100,
+          "event_risk_penalty": 0.0,
+          "concentration_penalty": 0.0,
+          "vega_concentration_penalty": 0.0,
+          "total_penalties": 0.0
+        },
+        "reasons": [
+          "Regime: Neutral regime alignment",
+          "Budget: Good fit: using 16% of remaining capacity",
+          "RoR: Excellent RoR: 1.34x",
+          "Diversification: Good: First position in portfolio",
+          "Liquidity: Excellent liquidity: 1.2% avg spread"
+        ],
+        "warnings": []
+      }
+    ],
+    "rejected_summary": {
+      "insufficient_risk_budget": 1
+    },
+    "total_candidates_evaluated": 4,
+    "approved_count": 3,
+    "total_recommended_risk": 2717.0,
+    "portfolio_risk_before": 0.0,
+    "portfolio_risk_after": 2717.0,
+    "portfolio_capacity_remaining": 2533.0
+  }
+}
